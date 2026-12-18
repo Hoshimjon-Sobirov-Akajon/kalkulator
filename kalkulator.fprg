@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="kalkulator"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 02:00:13 PM"/>
+        <attribute name="created" value="dXNlcjtXSU4tSEtNSDJORFFIRFM7MjAyNi0xMi0xODswODo1ODowMiBBTTsyODAw"/>
+        <attribute name="edited" value="dXNlcjtXSU4tSEtNSDJORFFIRFM7MjAyNi0xMi0xODswMjowMDoxMyBQTTsyOzI5MDc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <declare name="j" type="Real" array="False" size=""/>
+            <declare name="amal" type="String" array="False" size=""/>
+            <declare name="tugash" type="String" array="False" size=""/>
+            <assign variable="tugash" expression="&quot;yoq&quot;"/>
+            <while expression="tugash == &quot;yoq&quot;">
+                <output expression="&quot;1-son&quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;amal&quot;" newline="True"/>
+                <input variable="amal"/>
+                <while expression="amal != &quot;+&quot; and amal != &quot;-&quot; and amal != &quot;*&quot; and amal != &quot;/&quot;">
+                    <output expression="&quot;Amal noto'g'ri qayta kiriting:&quot;" newline="True"/>
+                    <input variable="amal"/>
+                </while>
+                <output expression="&quot;2-son&quot;" newline="True"/>
+                <input variable="b"/>
+                <while expression="b == 0 and amal == &quot;/&quot;">
+                    <output expression="&quot;Sonni 0 ga bo'lish mumkin emas. Boshqa 0 bo'lmagan son yozing!&quot;" newline="True"/>
+                    <input variable="b"/>
+                </while>
+                <if expression="amal == &quot;+&quot;">
+                    <then>
+                        <assign variable="j" expression="a + b"/>
+                        <output expression="j" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="amal == &quot;-&quot;">
+                            <then>
+                                <assign variable="j" expression="a - b"/>
+                                <output expression="j" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="amal == &quot;*&quot;">
+                                    <then>
+                                        <assign variable="j" expression="a*b"/>
+                                        <output expression="j" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="amal == &quot;/&quot;">
+                                            <then>
+                                                <if expression="b == 0">
+                                                    <then>
+                                                        <output expression="&quot;nolga bolib bolmaydi&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="j" expression="a / b"/>
+                                                        <output expression="j" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <output expression="&quot;bunday amal mavjud emas&quot;" newline="True"/>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Javob: &quot; &amp; j" newline="True"/>
+                <output expression="&quot;Dastur to&#8216;xtatilsinmi? (ha/yoq)&quot;" newline="True"/>
+                <input variable="tugash"/>
+            </while>
+            <output expression="&quot;Kalkulyator ishini tugatdi !&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
